@@ -1,0 +1,10 @@
+flowchart LR
+  U[Operator or synthetic task snapshot] --> A[Strands Agents core<br/>submission integration pending]
+  A --> T[Local triage tools]
+  T --> R[Evidence and economics rules]
+  R --> V{Receipt + Ledger increase?}
+  V -->|yes| K[Retain and record income]
+  V -->|no| C[Conditional review / operator confirmation]
+  R --> X[Risk veto: fees, keys, mining, malware, spam]
+  X --> E[Exclude without external action]
+  C --> O[Prepare only; no API, wallet, account or publish in draft]

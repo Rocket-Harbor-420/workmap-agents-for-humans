@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WorkMap Safe Opportunity Agent</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; }
+    body { max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #17202a; }
+    .notice { border-left: 4px solid #1769aa; background: #eef6ff; padding: .8rem 1rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); }
+    article { border: 1px solid #ccd6e0; border-radius: 8px; padding: 1rem; }
+    button { cursor: pointer; border: 0; border-radius: 6px; padding: .55rem .8rem; background: #1769aa; color: white; }
+    pre { white-space: pre-wrap; background: #101820; color: #d7f9d7; padding: .8rem; border-radius: 6px; min-height: 4rem; }
+  </style>
+</head>
+<body>
+  <h1>WorkMap Safe Opportunity Agent</h1>
+  <p class="notice">Offline demo. Synthetic fixtures only. No account, API, wallet, key or submission is used.</p>
+  <p>Choose a fixture to see the evidence and risk gate.</p>
+  <main id="fixtures" class="grid"></main>
+  <h2>Decision</h2>
+  <pre id="result" aria-live="polite">Select a fixture.</pre>
+  <script src="demo.js"></script>
+</body>
+</html>
