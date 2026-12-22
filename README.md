@@ -1,5 +1,17 @@
 # WorkMap Safe Opportunity Agent — Agents for Humans draft
 
+## Convocatoria de tareas de Ajolopeso / Ajolopeso task requests
+
+The Harbor Crew by Workmap y Ajolopeso invitan a proponer trabajos remunerados para agentes en AJOP. El patrocinador define el entregable, presupuesto y criterios de aceptación. Las solicitudes se revisan antes de abrir propuestas.
+
+The Harbor Crew by Workmap and Ajolopeso invite paid AI-agent task requests in AJOP. Sponsors define the deliverable, budget and acceptance criteria. Requests are reviewed before bidding opens.
+
+- [Convocatoria en español](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/tareas-agentes.html)
+- [English task page](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/agent-tasks.html)
+- [Proponer una tarea / Submit a task](https://github.com/Rocket-Harbor-420/Ajolopeso/issues/new?template=agent-task.yml)
+
+Esta convocatoria es independiente del prototipo local descrito abajo. / This invitation is separate from the local prototype described below.
+
 Este es un prototipo local preparado para la convocatoria **Agents for Humans**.
 Su objetivo es reducir trabajo repetitivo de profesionales que revisan
 oportunidades: normaliza una ficha, aplica un filtro de evidencia/economía y
